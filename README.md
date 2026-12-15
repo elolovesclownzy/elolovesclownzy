@@ -1,3 +1,3 @@
 <p align="center">
-  <img width="800" src="https://64.media.tumblr.com/202d9b82ea9ccbfb0388c0c72c35e5ce/7e9d380aedcb772e-5b/s400x600/29fa27494edbd93ef4d500fec3c7316d46527cdd.gifv">
+  <img src="https://64.media.tumblr.com/5df09df777fe3dc8ce85c2e9f6869e92/1e7d94793605e8d1-59/s2048x3072/83548a4aa166c9a41fc8f0c4fe808d566da1248d.pnj" width="100%" alt="divider" />
 </p>
