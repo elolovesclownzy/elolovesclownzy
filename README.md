@@ -5,5 +5,5 @@
   <img src="https://media.discordapp.net/attachments/1555056363644915814/1582315006106796032/Untitled309_20261215153416.png?ex=6b224d2f&is=6b20fbaf&hm=e023525e0df5ff2a3ba3475bbd86c27ab0ea1ae00f2ec13d425feb9f92b0b295&format=webp&quality=lossless" width="100%" alt="divider" />
 </p>
 <p align="center">
-  <img src="file:///C:/Users/ASUS/Downloads/lv_0_20261216150954-ezgif.com-speed.gif" width="100%" alt="divider" />
+  <img src="https://www.image2url.com/r2/default/gifs/1797411040194-a5d38d21-3436-4900-88be-3f9d1ad62e7f.gif" width="100%" alt="divider" />
 </p>
