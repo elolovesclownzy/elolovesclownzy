@@ -15,8 +15,6 @@
  [ʚ casino divider](https://tumblr.com/src-rat/827753816910938112/ˏˋ-casino-cards-dice-theme-ˎˊ)
 </details>
 <br>
-<br>
-<br>
 </div>
 <div align="center">
   <details>
