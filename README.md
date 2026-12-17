@@ -7,11 +7,11 @@
 <div align="center">
 
 <details>
-  <summary>. profile dividers cred .</summary>
+  <summary>𓏼 divider creds .</summary>
   <br>
 
- [clownzy video](tiktok.com/@reddstructive/video/7534414525077015815) 
-
+ [ʚ clownzy video](tiktok.com/@reddstructive/video/7534414525077015815) 
+ [ʚ casino divider](tumblr.com/src-rat/827753816910938112/ˏˋ-casino-cards-dice-theme-ˎˊ)
 </details>
 
 </div>
