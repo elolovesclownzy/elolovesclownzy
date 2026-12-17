@@ -23,9 +23,11 @@
     <summary>bs on ponytown I screenshotted</summary>
     <br>
     <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="divider" width="500">
+    <br>
     oomf what the fuck
     <br>
     <img src="https://instasize.com/api/image/45a38863a8962fe84cfffd8b68bed0cbef531dfa53a0544f42896524b8ceef95.png" alt="divider" width="500">
+    <br>
     ? .
   </details>
 </div>
