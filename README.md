@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="lv_0_20261217144402-ezgif.com-overlay.gif" width="100%" alt="divider" />
+  <img src="https://files.catbox.moe/2axqwt.gif" width="100%" alt="divider" />
 </p>
 <p align="center">
   <img src="https://64.media.tumblr.com/9990543afad87b24ea53f016e60fea43/9e4306b9d04b4d7a-f3/s400x600/6bc3bb3275ebbd246625ecc2f206c37eae5776c4.pnj" width="100%" alt="divider" />
