@@ -10,7 +10,9 @@
   <summary>𓏼 divider creds .</summary>
   <br>
 
- [ʚ clownzy video](https://tiktok.com/@reddstructive/video/7534414525077015815)  ,   [ʚ casino divider](https://tumblr.com/src-rat/827753816910938112/ˏˋ-casino-cards-dice-theme-ˎˊ)
+ [ʚ clownzy video](https://tiktok.com/@reddstructive/video/7534414525077015815)
+ <br>
+ [ʚ casino divider](https://tumblr.com/src-rat/827753816910938112/ˏˋ-casino-cards-dice-theme-ˎˊ)
 </details>
 
 </div>
