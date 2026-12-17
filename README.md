@@ -7,10 +7,10 @@
 <div align="center">
 
 <details>
-  <summary>this readme is under construction</summary>
+  <summary>. profile dividers cred .</summary>
   <br>
 
-  $$\color{#5c4949}{\textsf{test}}$$
+  $$\color{#b00b5}{\textsf{[clownzy video](tiktok.com/@reddstructive/video/7534414525077015815) :}}$$
 
 </details>
 
