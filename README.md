@@ -15,13 +15,13 @@
  [ʚ casino divider](https://tumblr.com/src-rat/827753816910938112/ˏˋ-casino-cards-dice-theme-ˎˊ)
 </details>
 <br>
-  .            . .
+<br>
 <br>
 </div>
 <div align="center">
   <details>
     <summary>bs on ponytown I screenshotted</summary>
     <br>
-    <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="Description" width="300">
+    <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="Description" width="500">
   </details>
 </div>
