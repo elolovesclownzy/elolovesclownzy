@@ -25,7 +25,7 @@
   <br>
   <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as georgenotfound
   <br>
-  <a href="https://github.com/oversleptt">@oversleptts</a> as evbo(?)
+  <a href="https://github.com/oversleptt">@oversleptt</a> as evbo
   <br>
   <a href="https://github.com/deviousduoz">@deviousduoz</a> as mapicc
   <br>
