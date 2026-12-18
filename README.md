@@ -47,7 +47,15 @@
     <br>
   <img src="https://instasize.com/api/image/d1ae0d98750dc764cbfcb2bfa1e95c83006d7995f0d031bda8e476fb94a488aa.png" width="500">
   <br>
-    zamgi ft. <a href="https://github.com/yaoiautism">@yaoiautism</a>, <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a>, <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a>
+    zamgi ft. 
+    <br>
+    <a href="https://github.com/yaoiautism">@yaoiautism</a> as pangi
+    <br>
+    <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as princezam
+    <br>
+    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as BALD fluxion
+    <br>
+    me as Jaden_MAN
   <br>
   <img src="https://instasize.com/api/image/01197a2845be9035a15640183adb042dd2acc0a6c2e883cfe738f887e68c07c5.png" width="500">
     <br>
@@ -57,9 +65,9 @@
     <br>
     <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as squiddo
     <br>
-    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluixon
+    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as bald fluxion again ew
     <br>
-    me as Jaden_MAN
+    me as Jaden_MAN again
   </details>
 </div>
 <div align="center">
