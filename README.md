@@ -38,5 +38,9 @@
     <img src="https://instasize.com/api/image/a9d490f901fdbde6518c515f42d0539efcf7f6b055370946c30b2f47897e3730.png" alt="divider" width="500">
     <br>
     apparently there was a yuri vs yaoi rap battle party
+     <br>
+    <img src="https://instasize.com/api/image/4535ee50c8fe9a9a8e34274787737a6aaee271cfefbeba8181dff8892a851548.png" alt="divider" width="500">
+    <br>
+    empty docks
   </details>
 </div>
