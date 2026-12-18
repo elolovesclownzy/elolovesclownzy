@@ -7,7 +7,7 @@
 <div align="center">
 
 <details>
-  <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special) </summary>
+  <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special and WIP, humfies, fluxarata and seagrox marriage too) </summary>
   <br>
 <p align="center">
  <img src="https://instasize.com/api/image/44c88663827952e79b193e84ea00ff13014130303c881466ff13c75ca14c91c5.png" alt="divider" width="800">
