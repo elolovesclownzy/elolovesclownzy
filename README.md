@@ -13,7 +13,25 @@
  <img src="https://instasize.com/api/image/44c88663827952e79b193e84ea00ff13014130303c881466ff13c75ca14c91c5.png" alt="divider" width="500">
 </p>
  <br>
-
+ featured:
+ <br>
+    <a href="https://github.com/yaoiautism">@yaoiautism</a> as ashswagg
+    <br>
+    <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as squiddo
+    <br>
+    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluxion
+    <br>
+    <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
+  <br>
+  <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as georgenotfound
+  <br>
+  <a href="https://github.com/oversleptt">@oversleptts</a> as evbo(?)
+  <br>
+  <a href="https://github.com/deviousduoz">@deviousduoz</a> as mapicc
+  <br>
+  <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
+  <br> me as dead jaden_MAN
+  
 </details>
 
 <details>
