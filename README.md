@@ -50,7 +50,7 @@
   <br>
   <img src="https://instasize.com/api/image/01197a2845be9035a15640183adb042dd2acc0a6c2e883cfe738f887e68c07c5.png" width="500">
     <br>
-    squidswag & zamgi w/ 
+    squidswag & zamgi w/<a href="https://github.com/yaoiautism">@yaoiautism</a>, <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a>, <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a>
   </details>
 </div>
 <div align="center">
