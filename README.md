@@ -57,3 +57,7 @@
     <img src="https://instasize.com/api/image/0d99790a8152bc7565216579c014d38934d368a0efe5151fc30b8c9db65b6580.png" alt="divider" width="500">
     <br>
     Niszura, unsure if nis has a tiktok account but the discord link checks it .
+    <br>
+    <p align="center">
+  <img src="https://64.media.tumblr.com/dc3d17717a61054beea10e6498b9e080/04d9330141ccd020-10/s2048x3072/325b1812941acecd5002d08ca215b36dbd893fb2.pnj" width="100%" alt="divider" />
+</p>
