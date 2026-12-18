@@ -53,4 +53,4 @@
     <br>
     <img src="https://instasize.com/api/image/a235ecc173cf523f823236acfb650531dafbbd4eeb7f99253b6a5fbff8abdc99.png" alt="divider" width="500">
     <br>
-    <a href="https://tiktok.com/@savannah.town">@savannah.town</a> & [@malibu_paradise_pegasus](https://tiktok.com/@malibu_paradise_pegasus)
+    <a href="https://tiktok.com/@savannah.town">@savannah.town</a> & <a href="https://tiktok.com/@malibu_paradise_pegasus">@malibu_paradise_pegasus</a>
