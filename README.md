@@ -7,7 +7,7 @@
 <div align="center">
 
 <details>
-  <summary>𓏼 divider creds .</summary>
+  <summary>𓏼 𝒟ivider creds .</summary>
   <br>
 
  [ʚ clownzy video](https://tiktok.com/@reddstructive/video/7534414525077015815)
@@ -47,3 +47,8 @@
     docks tornado thing ,, a bunch of people were just circling around
   </details>
 </div>
+<summary> 𓏼 ͜͜✚    m͟et 𝒞ontent 𝒞reators   .   </summary>
+    <br>
+    <img src="https://instasize.com/api/image/a235ecc173cf523f823236acfb650531dafbbd4eeb7f99253b6a5fbff8abdc99.png" alt="divider" width="500">
+    <br>
+    [@savannah.town](https://tiktok.com/@savannah.town) & [@malibu_paradise_pegasus](https://tiktok.com/@malibu_paradise_pegasus)
