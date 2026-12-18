@@ -58,6 +58,7 @@
     <br>
     Niszura, unsure if nis has a tiktok account but the discord link checks it .
     <br>
+  </details>
     <p align="center">
   <img src="https://64.media.tumblr.com/dc3d17717a61054beea10e6498b9e080/04d9330141ccd020-10/s2048x3072/325b1812941acecd5002d08ca215b36dbd893fb2.pnj" width="100%" alt="divider" />
 </p>
