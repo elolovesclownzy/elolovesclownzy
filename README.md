@@ -35,7 +35,7 @@
   <br> 
   me as dead jaden_MAN
   <br>
-  <a href="https://github.com/4Pareo">@4Pareo</a> as rotten girl miku
+  <a href="https://github.com/4Pareo">@4Pareo</a> as miku ,, I thinj
   <br>
   <a href="https://github.com/mpregW0w">@mpregW0wr</a> as The_codmaster14
   
