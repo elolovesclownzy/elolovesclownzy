@@ -19,7 +19,7 @@
     <br>
     <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as squiddo
     <br>
-    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as EMO fluxion FYO YOURE ALWAYS FUCKING EMO
+    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as EMO SLEEPY GACHALIFE fluxion
     <br>
     <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
   <br>
@@ -33,7 +33,7 @@
   <br> 
   me as dead jaden_MAN
   <br>
-  <a href="https://github.com/4Pareo">@4Pareo</a> as rotten girl miku (they're right there trust me)
+  <a href="https://github.com/4Pareo">@4Pareo</a> as rotten girl miku
   
 </details>
 
