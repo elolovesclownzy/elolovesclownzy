@@ -59,13 +59,14 @@
     Niszura, unsure if nis has a tiktok account but the discord link checks it .
     <br>
   </details>
-    <p align="center">
-  <img src="https://64.media.tumblr.com/dc3d17717a61054beea10e6498b9e080/04d9330141ccd020-10/s2048x3072/325b1812941acecd5002d08ca215b36dbd893fb2.pnj" width="100%" alt="divider" />
-</p>
+  <br>
  <p align="center">
   <img src="https://instasize.com/api/image/50f3b3177a80e6accec5ac60ef9fdd51d28c4fa28f76f17c21b37bfe5ef5def9.gif" width="100%" alt="divider" />
 </p>
   <br>
  <p align="center">
   <img src="https://instasize.com/api/image/a85ec8814520f0d3dcba8685381a70de574524fdd71de7a1024c0704b0e134b6.gif" width="100%" alt="divider" />
+</p>
+ <p align="center">
+  <img src="https://64.media.tumblr.com/dc3d17717a61054beea10e6498b9e080/04d9330141ccd020-10/s2048x3072/325b1812941acecd5002d08ca215b36dbd893fb2.pnj" width="100%" alt="divider" />
 </p>
