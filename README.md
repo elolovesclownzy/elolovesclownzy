@@ -19,7 +19,7 @@
     <br>
     <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as squiddo
     <br>
-    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluxion
+    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as EMO fluxion FYO YOURE ALWAYS FUCKING EMO
     <br>
     <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
   <br>
