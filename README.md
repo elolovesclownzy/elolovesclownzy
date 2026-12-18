@@ -31,9 +31,12 @@
     <img src="https://instasize.com/api/image/ecca460b2ab121fca469fc0445455c0dfcc12851808d689750608bac02a30954.png" alt="divider" width="500">
      <br>
      <br>
-    <br>
     <img src="https://instasize.com/api/image/c8b5210e3a91bd9f121da1cb629b17bcf850cfe2dc80d52e7df77bfcf64b63da.png" alt="divider" width="500">
     <br>
     oh ok
+     <br>
+    <img src="https://instasize.com/api/image/a9d490f901fdbde6518c515f42d0539efcf7f6b055370946c30b2f47897e3730.png" alt="divider" width="500">
+    <br>
+    apparently there was a yuri vs yaoi rap battle party
   </details>
 </div>
