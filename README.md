@@ -14,7 +14,6 @@
  <br>
  [ʚ casino divider](https://tumblr.com/src-rat/827753816910938112/ˏˋ-casino-cards-dice-theme-ˎˊ)
 </details>
-<br>
 </div>
 <div align="center">
   <details>
@@ -54,3 +53,7 @@
     <img src="https://instasize.com/api/image/a235ecc173cf523f823236acfb650531dafbbd4eeb7f99253b6a5fbff8abdc99.png" alt="divider" width="500">
     <br>
     <a href="https://tiktok.com/@savannah.town">@savannah.town</a> & <a href="https://tiktok.com/@malibu_paradise_pegasus">@malibu_paradise_pegasus</a>
+    <br>
+    <img src="https://instasize.com/api/image/0d99790a8152bc7565216579c014d38934d368a0efe5151fc30b8c9db65b6580.png" alt="divider" width="500">
+    <br>
+    Niszura, unsure if nis has a tiktok account but the discord link checks it .
