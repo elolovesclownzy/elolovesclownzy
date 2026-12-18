@@ -10,7 +10,7 @@
   <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special) </summary>
   <br>
 <p align="center">
- <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="divider" width="500">
+ <img src="https://instasize.com/api/image/44c88663827952e79b193e84ea00ff13014130303c881466ff13c75ca14c91c5.png" alt="divider" width="500">
 </p>
  <br>
 
