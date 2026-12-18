@@ -48,7 +48,7 @@
     <p align="center">
   <img src="Fhttps://instasize.com/api/image/d1ae0d98750dc764cbfcb2bfa1e95c83006d7995f0d031bda8e476fb94a488aa.png" width="500" />
   <br>
-  <img src="https://instasize.com/api/image/01197a2845be9035a15640183adb042dd2acc0a6c2e883cfe738f887e68c07c5.png" width="500" />
+  <img src="https://instasize.com/api/image/d1ae0d98750dc764cbfcb2bfa1e95c83006d7995f0d031bda8e476fb94a488aa.png" width="500" />
 </p>
     <br>
     squidswag & zamgi w/ 
