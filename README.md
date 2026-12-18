@@ -7,6 +7,16 @@
 <div align="center">
 
 <details>
+  <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special) </summary>
+  <br>
+<p align="center">
+ <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="divider" width="500">
+</p>
+ <br>
+
+</details>
+
+<details>
   <summary>𓏼 𝒟ivider creds .</summary>
   <br>
 
