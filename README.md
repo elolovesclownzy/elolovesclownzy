@@ -30,7 +30,10 @@
   <a href="https://github.com/deviousduoz">@deviousduoz</a> as mapicc
   <br>
   <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
-  <br> me as dead jaden_MAN
+  <br> 
+  me as dead jaden_MAN
+  <br>
+  <a href="https://github.com/4Pareo">@4Pareo</a> as rotten girl miku (they're right there trust me)
   
 </details>
 
