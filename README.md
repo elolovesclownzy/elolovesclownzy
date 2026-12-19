@@ -22,7 +22,7 @@
 <p align="center">
  <img src="https://instasize.com/api/image/44c88663827952e79b193e84ea00ff13014130303c881466ff13c75ca14c91c5.png" alt="divider" width="800">
 </p>
-    squidswagㅤ ·
+    squidswag
   <br>
   <br>
  featured:
@@ -46,6 +46,30 @@
   me as dead jaden_MAN
   <br>
   <a href="https://github.com/4Pareo">@4Pareo</a> as miku ,, I thinj
+  <br>
+  <a href="https://github.com/mpregW0w">@mpregW0w</a> as The_codmaster14
+  <p align="center">
+ <img src="https://instasize.com/api/image/3829a4ad468bdda32cc973962a1d6d14e12994614b7f705d9ad67902f4649d18.png" alt="divider" width="800">
+</p>
+<a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluxion
+    <br>
+    me as statesmp saparata
+    <br>
+    <a href="https://github.com/yaoiautism">@yaoiautism</a> as , ??who is that
+    <br>
+    <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
+  <br>
+  <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as georgenotfound
+  <br>
+  <a href="https://github.com/oversleptt">@oversleptt</a> as seawatt
+  <br>
+  <a href="https://github.com/deviousduoz">@deviousduoz</a> as mapicc
+  <br>
+  <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
+  <br> 
+  <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> princezam
+  <br>
+  <a href="https://github.com/4Pareo">@4Pareo</a> as miku
   <br>
   <a href="https://github.com/mpregW0w">@mpregW0w</a> as The_codmaster14
   
