@@ -31,7 +31,7 @@
     <br>
     <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as squiddo
     <br>
-    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as EMO SLEEPY GACHALIFE fluxion
+    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as EMO SLEEPY GACHALIFE fluixon
     <br>
     <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
   <br>
@@ -51,7 +51,7 @@
   <p align="center">
  <img src="https://instasize.com/api/image/3829a4ad468bdda32cc973962a1d6d14e12994614b7f705d9ad67902f4649d18.png" alt="divider" width="800">
 </p>
-<a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluxion
+<a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluixon
     <br>
     me as statesmp saparata
     <br>
