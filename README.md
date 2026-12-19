@@ -1,5 +1,5 @@
 <div align="center">
-  Nobody talk to me.
+  NOBODY talk to me
   <br>
   saparata is alive.
   <br>
@@ -17,12 +17,12 @@
 <div align="center">
 
 <details>
-  <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special and WIP, humfies, fluxarata and seagrox marriage too) </summary>
+  <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special) </summary>
   <br>
 <p align="center">
  <img src="https://instasize.com/api/image/44c88663827952e79b193e84ea00ff13014130303c881466ff13c75ca14c91c5.png" alt="divider" width="800">
 </p>
-    ♡ㅤㅤㅤ⑅ 𝒮quid𝒮wag ㅤㅤㅤ ·
+    squidswagㅤ ·
   <br>
   <br>
  featured:
@@ -47,7 +47,7 @@
   <br>
   <a href="https://github.com/4Pareo">@4Pareo</a> as miku ,, I thinj
   <br>
-  <a href="https://github.com/mpregW0w">@mpregW0wr</a> as The_codmaster14
+  <a href="https://github.com/mpregW0w">@mpregW0w</a> as The_codmaster14
   
 </details>
 
