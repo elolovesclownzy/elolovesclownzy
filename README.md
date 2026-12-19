@@ -1,3 +1,10 @@
+<div align="center">
+  Nobody talk to me.
+  saparata is alive.
+  clownzy is alive.
+  uu!branzy is alive.
+</div>
+<br>
 <p align="center">
   <img src="https://files.catbox.moe/2axqwt.gif" width="100%" alt="divider" />
 </p>
