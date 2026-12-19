@@ -48,6 +48,8 @@
   <a href="https://github.com/4Pareo">@4Pareo</a> as miku ,, I thinj
   <br>
   <a href="https://github.com/mpregW0w">@mpregW0w</a> as The_codmaster14
+  <br>
+  <br>
   <p align="center">
  <img src="https://instasize.com/api/image/3829a4ad468bdda32cc973962a1d6d14e12994614b7f705d9ad67902f4649d18.png" alt="divider" width="800">
 </p>
@@ -67,7 +69,7 @@
   <br>
   <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
   <br> 
-  <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> princezam
+  <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as princezam
   <br>
   <a href="https://github.com/4Pareo">@4Pareo</a> as miku
   <br>
