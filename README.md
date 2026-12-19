@@ -53,6 +53,10 @@
   <p align="center">
  <img src="https://instasize.com/api/image/3829a4ad468bdda32cc973962a1d6d14e12994614b7f705d9ad67902f4649d18.png" alt="divider" width="800">
 </p>
+  <br>
+  fluxarata
+  <br>
+  <Br>
 <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluixon
     <br>
     me as statesmp saparata
