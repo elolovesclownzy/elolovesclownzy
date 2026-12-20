@@ -1,5 +1,5 @@
 <div align="center">
-  $$\color{#c21036}{\text{hi}}$$
+  $$\color{#c21036}{\textf{hi}}$$
 </div>
 <br>
 <p align="center">
