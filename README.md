@@ -1,5 +1,3 @@
-<div align="center">
-  $$\color{#c21036}{\textsf{hi}}$$
 </div>
 <br>
 <p align="center">
