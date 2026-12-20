@@ -1,4 +1,5 @@
-
+<div align="center">
+  $$\color{#c21036}{\text{hi}}$$
 </div>
 <br>
 <p align="center">
