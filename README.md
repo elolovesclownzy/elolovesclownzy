@@ -128,7 +128,7 @@
     <br>
     what do I even caption this
     <br>
-    <a href="https://github.com/SIGMATHEGOAT">@ySIGMATHEGOAT</a>
+    <a href="https://github.com/SIGMATHEGOAT">@SIGMATHEGOAT</a>
     <br>
     <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a>
   <br>
