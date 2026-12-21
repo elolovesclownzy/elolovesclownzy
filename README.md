@@ -124,17 +124,14 @@
     <br>
     me as Jaden_MAN
   <br>
-  <img src="https://instasize.com/api/image/01197a2845be9035a15640183adb042dd2acc0a6c2e883cfe738f887e68c07c5.png" width="500">
+  <img src="https://instasize.com/api/image/d6bd9859f19a2025bc33f4504fc72134d2cdfe70a0929d15074bb7f808a45009.png" width="500">
     <br>
-    squidswag ft. :
+    what do I even caption this
     <br>
-    <a href="https://github.com/yaoiautism">@yaoiautism</a> as ashswagg
+    <a href="https://github.com/SIGMATHEGOAT">@ySIGMATHEGOAT</a>
     <br>
-    <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as squiddo
-    <br>
-    <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as bald fluxion again ew
-    <br>
-    me as Jaden_MAN again
+    <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a>
+  <br>
   </details>
 </div>
 <div align="center">
