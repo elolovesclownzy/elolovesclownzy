@@ -71,7 +71,7 @@
   seagrox
   <br>
   <br>
-  <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as grox<img src="https://img.freetextospeech.com/i/ruztqnd8.gif" width="25" /><a href="https://github.com/oversleptt">@oversleptt</a> as seawatt
+  <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as grox  <img src="https://img.freetextospeech.com/i/ruztqnd8.gif" width="25" />  <a href="https://github.com/oversleptt">@oversleptt</a> as seawatt
   <br>
   <a href="https://github.com/yaoiautism">@yaoiautism</a> as , schpood
     <br>
