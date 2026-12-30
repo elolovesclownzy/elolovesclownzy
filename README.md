@@ -35,11 +35,7 @@
   <br>
   <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
   <br> 
-  me as dead jaden_MAN
-  <br>
-  <a href="https://github.com/4Pareo">@4Pareo</a> as miku ,, I thinj
-  <br>
-  <a href="https://github.com/mpregW0w">@mpregW0w</a> as The_codmaster14
+  me as jaden_MAN
   <br>
   <br>
   <p align="center">
@@ -51,7 +47,7 @@
   <Br>
 <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluixon
     <br>
-    me as statesmp saparata
+    me as saparata
     <br>
     <a href="https://github.com/yaoiautism">@yaoiautism</a> as , schpood
     <br>
@@ -67,10 +63,31 @@
   <br> 
   <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as princezam
   <br>
-  <a href="https://github.com/4Pareo">@4Pareo</a> as miku
   <br>
-  <a href="https://github.com/mpregW0w">@mpregW0w</a> as The_codmaster14
-  
+   <p align="center">
+ <img src="https://instasize.com/api/image/3829a4ad468bdda32cc973962a1d6d14e12994614b7f705d9ad67902f4649d18.png" alt="divider" width="800">
+</p>
+  <br>
+  seagrox
+  <br>
+  <br>
+    <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as grox ❤︎⁠
+  <br>
+  <a href="https://github.com/oversleptt">@oversleptt</a> as seawatt ❤︎⁠
+  <br>
+  <a href="https://github.com/yaoiautism">@yaoiautism</a> as , schpood
+    <br>
+    <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
+  <br>
+  <a href="https://github.com/deviousduoz">@deviousduoz</a> as mapicc
+  <br>
+  <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
+  <br> 
+  <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> as princezam
+  <br>
+  <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as fluixon
+  <br>
+  me as jaden_MAN
 </details>
 
 <details>
