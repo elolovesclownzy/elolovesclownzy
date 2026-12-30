@@ -65,7 +65,7 @@
   <br>
   <br>
    <p align="center">
- <img src="instasize.com/api/image/11d09eb3d798ce3ace0e12b661d1cad022c7ddbefc274b82049ed1d4c1538b98.png" alt="divider" width="800">
+ <img src="https://instasize.com/api/image/11d09eb3d798ce3ace0e12b661d1cad022c7ddbefc274b82049ed1d4c1538b98.png" alt="divider" width="800">
 </p>
   <br>
   seagrox
