@@ -151,6 +151,7 @@
     <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a>
   <br>
     <img src="https://instasize.com/api/image/453a436ec180b075bc085b42812535e8bf9d4de4ba37848e276fd34d1f77daf3.png" width="500">
+    <br>
     jay (<a href="https://github.com/deviousduoz">@deviousduoz</a>) larp
   </details>
 </div>
