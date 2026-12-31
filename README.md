@@ -1,5 +1,40 @@
-</div>
+<div align="center">
+  <details>
+    <summary>friendshit is magic</summary>
+    <br>
+    <p align="center">
+ <img src="https://instasize.com/api/image/011a45013526396f3f8e9d9def1e116a7fe6a8a80f958c022dc5bad99182ced4.png" alt="divider" width="800">
+    6 hours before new years eve 
+      <br>
+      <br>
+       <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> : averythemayo
+      <br>
+      <a href="https://github.com/yaoiautism">@yaoiautism</a> : theobaldthebird
+      <br>
+      <a href="https://github.com/raysinet-tea">@raysinet-tea</a> : loki
+      <br>
+      <a href="https://github.com/deviousduoz">@deviousduoz</a> : mapicc
+      <br>
+       <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> : doombringer
+      <br>
+      <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> : remi
+      <br>
+      <a href="https://github.com/HXTERICRANZZ">@HXTERICRANZZ6</a> : goku
+      <br>
+      <a href="https://github.com/yaoimaster234">@yaoimaster234</a> : gojo
+      <br>
+      <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> : fluixon
+      <br>
+      <a href="https://github.com/datingdetergent">@datingdetergent</a> : mania (sona)
+      <br>
+      <a href="https://github.com/angelzz-zz">@angelzz-zz</a> : manepear
 <br>
+      <a href="https://github.com/ultimatesam">@ultimatesam</a> as ultimatum
+      <br>
+      <a href="https://github.com/elolovesclownzy">@elolovesclownzy</a> (me) : jaden_MAN
+  </details>
+    </p>
+
 <p align="center">
   <img src="https://files.catbox.moe/2axqwt.gif" width="100%" alt="divider" />
 </p>
@@ -35,6 +70,7 @@
   <br>
   <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> as mrsdoombringer
   <br> 
+  
   me as jaden_MAN
   <br>
   <br>
