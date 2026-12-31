@@ -42,7 +42,7 @@
       <br>
       <a href="https://github.com/elolovesclownzy">@elolovesclownzy</a> (me) : jaden_MAN
   </details>
-  <br>
+
 <details>
   <summary> marriages </summary>
   <br>
