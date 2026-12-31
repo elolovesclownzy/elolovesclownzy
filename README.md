@@ -1,3 +1,13 @@
+
+    </p>
+
+<p align="center">
+  <img src="https://files.catbox.moe/2axqwt.gif" width="100%" alt="divider" />
+</p>
+<p align="center">
+  <img src="https://64.media.tumblr.com/9990543afad87b24ea53f016e60fea43/9e4306b9d04b4d7a-f3/s400x600/6bc3bb3275ebbd246625ecc2f206c37eae5776c4.pnj" width="100%" alt="divider" />
+</p>
+<div align="center">
 <div align="center">
   <details>
     <summary>friendshit is magic</summary>
@@ -33,16 +43,7 @@
       <br>
       <a href="https://github.com/elolovesclownzy">@elolovesclownzy</a> (me) : jaden_MAN
   </details>
-    </p>
-
-<p align="center">
-  <img src="https://files.catbox.moe/2axqwt.gif" width="100%" alt="divider" />
-</p>
-<p align="center">
-  <img src="https://64.media.tumblr.com/9990543afad87b24ea53f016e60fea43/9e4306b9d04b4d7a-f3/s400x600/6bc3bb3275ebbd246625ecc2f206c37eae5776c4.pnj" width="100%" alt="divider" />
-</p>
-<div align="center">
-
+  <br>
 <details>
   <summary> marriages </summary>
   <br>
