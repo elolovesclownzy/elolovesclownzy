@@ -102,7 +102,7 @@
 </div>
 <div align="center">
   <details>
-    <summary>CLIP town (click for ponytown clips no clickbait)</summary>
+    <summary>clip town</summary>
     <br>
     <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="divider" width="500">
     <br>
@@ -150,6 +150,8 @@
     <br>
     <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a>
   <br>
+    <img src="https://instasize.com/api/image/453a436ec180b075bc085b42812535e8bf9d4de4ba37848e276fd34d1f77daf3.png" width="500">
+    jay (<a href="https://github.com/deviousduoz">@deviousduoz</a>) larp
   </details>
 </div>
 <div align="center">
