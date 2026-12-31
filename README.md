@@ -14,7 +14,7 @@
     <p align="center">
  <img src="https://instasize.com/api/image/011a45013526396f3f8e9d9def1e116a7fe6a8a80f958c022dc5bad99182ced4.png" alt="divider" width="800">
      <br>
-    6 hours before new years eve 
+    6 hours before 2027 new years eve 
       <br>
       <br>
        <a href="https://github.com/Blossoming-Truth">@Blossoming-Truth</a> : averythemayo
