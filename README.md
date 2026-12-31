@@ -27,7 +27,7 @@
       <br>
        <a href="https://github.com/mrsdoombringer">@mrsdoombringer</a> : doombringer
       <br>
-      <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> : remi
+      <a href="https://github.com/fufuyio1206">@fufuyio1206</a> : remi
       <br>
       <a href="https://github.com/HXTERICRANZZ">@HXTERICRANZZ</a> : goku
       <br>
