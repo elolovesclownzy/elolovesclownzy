@@ -29,7 +29,7 @@
       <br>
       <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> : remi
       <br>
-      <a href="https://github.com/HXTERICRANZZ">@HXTERICRANZZ6</a> : goku
+      <a href="https://github.com/HXTERICRANZZ">@HXTERICRANZZ</a> : goku
       <br>
       <a href="https://github.com/yaoimaster234">@yaoimaster234</a> : gojo
       <br>
