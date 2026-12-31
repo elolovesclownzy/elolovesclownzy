@@ -9,7 +9,7 @@
 <div align="center">
 
 <details>
-  <summary> 𓏫 ℳᥲrrіᥲgᥱs  𓏲⠀ ：ྀི (special) </summary>
+  <summary> marriages </summary>
   <br>
 <p align="center">
  <img src="https://instasize.com/api/image/44c88663827952e79b193e84ea00ff13014130303c881466ff13c75ca14c91c5.png" alt="divider" width="800">
@@ -92,7 +92,7 @@
 </details>
 
 <details>
-  <summary>𓏼 𝒟ivider creds .</summary>
+  <summary>divider source</summary>
   <br>
 
  [ʚ clownzy video](https://tiktok.com/@reddstructive/video/7534414525077015815)
@@ -102,7 +102,7 @@
 </div>
 <div align="center">
   <details>
-    <summary>bs on ponytown I screenshotted</summary>
+    <summary>ponytown CLIPPED</summary>
     <br>
     <img src="https://instasize.com/api/image/8a307e0af6546678fef34650d0b611a225778cb5636b8254cbe00076c3c5e9d7.png" alt="divider" width="500">
     <br>
@@ -154,7 +154,7 @@
 </div>
 <div align="center">
   <details>
-<summary> 𓏼 ͜͜✚    m͟et 𝒞ontent 𝒞reators   .   </summary>
+<summary> met content creators  </summary>
     <br>
     <img src="https://instasize.com/api/image/a235ecc173cf523f823236acfb650531dafbbd4eeb7f99253b6a5fbff8abdc99.png" alt="divider" width="500">
     <br>
