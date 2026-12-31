@@ -61,7 +61,7 @@
     <br>
     <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> as EMO SLEEPY GACHALIFE fluixon
     <br>
-    <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
+    <a href="https://github.com/fufuyio1206">@fufuyio1206</a> as wemmbu
   <br>
   <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as georgenotfound
   <br>
@@ -88,7 +88,7 @@
     <br>
     <a href="https://github.com/yaoiautism">@yaoiautism</a> as , schpood
     <br>
-    <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
+    <a href="https://github.com/fufuyio1206">@fufuyio1206</a> as wemmbu
   <br>
   <a href="https://github.com/raysinet-tea">@raysinet-tea</a> as georgenotfound
   <br>
@@ -115,7 +115,7 @@
   <br>
   <a href="https://github.com/yaoiautism">@yaoiautism</a> as , schpood
     <br>
-    <a href="https://github.com/fufuiyo1206">@fufuiyo1206</a> as wemmbu
+    <a href="https://github.com/fufuyio1206">@fufuyio1206</a> as wemmbu
   <br>
   <a href="https://github.com/deviousduoz">@deviousduoz</a> as mapicc
   <br>
