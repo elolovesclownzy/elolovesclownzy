@@ -31,7 +31,7 @@
       <br>
       <a href="https://github.com/HXTERICRANZZ">@HXTERICRANZZ</a> : goku
       <br>
-      <a href="https://github.com/">@yaoimaster234</a> : gojo
+      <a href="https://github.com/Avery-whatsinyourinventory">@Avery-whatsinyourinventory</a> : gojo
       <br>
       <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> : fluixon
       <br>
