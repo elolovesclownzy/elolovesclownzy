@@ -31,7 +31,7 @@
       <br>
       <a href="https://github.com/HXTERICRANZZ">@HXTERICRANZZ</a> : goku
       <br>
-      <a href="https://github.com/yaoimaster234">@yaoimaster234</a> : gojo
+      <a href="https://github.com/">@yaoimaster234</a> : gojo
       <br>
       <a href="https://github.com/kazumiofdaphnes">@kazumiofdaphnes</a> : fluixon
       <br>
@@ -189,7 +189,7 @@
   <br>
     <img src="https://instasize.com/api/image/453a436ec180b075bc085b42812535e8bf9d4de4ba37848e276fd34d1f77daf3.png" width="500">
     <br>
-    jay (<a href="https://github.com/deviousduoz">@deviousduoz</a>) larp
+    jay (<a href="https://github.com/deviousduoz">@deviousduoz</a>) larp <a href="https://github.com/sanchoppanza">@sanchoppanza</a>
   </details>
 </div>
 <div align="center">
